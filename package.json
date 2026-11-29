@@ -25,21 +25,21 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-error-boundary": "^6.1.6",
-    "react-router-dom": "^7.0.0",
+    "react-router-dom": "^7.18.7",
     "zod": "^4.0.0",
-    "zustand": "^5.0.0"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@playwright/test": "latest",
-    "@tailwindcss/vite": "^4.0.0",
+    "@tailwindcss/vite": "^4.3.5",
     "@testing-library/jest-dom": "latest",
     "@testing-library/react": "latest",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.0.0",
+    "@types/node": "^26.6.10",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "latest",
     "jsdom": "latest",
-    "tailwindcss": "^4.0.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "latest",
     "vitest": "latest"
